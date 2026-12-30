@@ -1,0 +1,8 @@
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "smiley-finance",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "."
+  }
+}
